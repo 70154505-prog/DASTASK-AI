@@ -1,0 +1,36 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+
+# Local backend runtime data
+backend/dastak_local.db
+backend/uploads/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Legacy duplicate frontend tree (frontend/ is canonical)
+/main.tsx
+/package.json
+/package-lock.json
+/tsconfig.json
+/vite.config.ts
+/pages/
+/services/
+/styles/
